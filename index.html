@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kento Usui</title>
+<meta name="claude:search" content="A one-page bilingual English and Japanese academic website for an ocean-science PhD student, with About, Publications, CV and Contact sections on a single scrolling page. A left profile column with round portrait, name, affiliation and icon links that stays in place, and the sections scroll on the right under bold headings over thin rules. Similar to a researcher homepage or academic one-pager.">
+<meta name="description" content="I am a Ph.D. student in the Department of Earth and Planetary Science at the University of Tokyo. My research focuses on (sub)mesoscale air-sea interaction in the Kuroshio Extension region and how these small scale air-sea interaction processes have rectifying effect on the large-scale circulations in this region.">
+<link rel="alternate" hreflang="ja" href="ja/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=20261225f">
+<script src="assets/theme.js?v=20261225f"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ==================== TOP BAR ==================== -->
+<!-- Jump links to each section of this page -->
+<nav class="bar" aria-label="Main"><div class="wrap">
+<a class="brand" href="#about">Kento Usui</a>
+<ul class="menu">
+  <li><a href="#about">About</a></li>
+  <li><a href="#publications">Publications</a></li>
+  <li><a href="#cv">CV</a></li>
+  <li><a href="#contact">Contact</a></li>
+</ul>
+<div class="lang"><span lang="en">EN</span><a href="ja/" lang="ja" hreflang="ja">日本語</a></div>
+<button id="theme-toggle" class="theme" type="button" aria-label="Toggle dark mode"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button>
+</div></nav>
+
+<div class="layout wrap">
+
+<!-- ==================== PROFILE (left column) ==================== -->
+<!-- Photo, name, affiliation and profile links. Stays in place while the page scrolls -->
+<aside class="side" id="about">
+<img class="portrait" src="assets/portrait.svg?v=20261225f" alt="Kento Usui" width="160" height="160">
+<div class="who">
+<p class="name">Kento Usui</p>
+<p class="alt">臼井 健人</p>
+<p class="aff">Ph.D. student in Physical Oceanography, University of Tokyo</p>
+</div>
+<!-- PROFILE LINKS: each link is one <li>. Edit the URL in href="..." -->
+<ul class="icons">
+  <!-- Email -->
+  <li><a href="mailto:k_usui@eps.s.u-tokyo.ac.jp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="M3 7l9 6 9-6"/></svg>Email</a></li>
+  <!-- Google Scholar -->
+  <li><a href="https://scholar.google.co.jp/citations?hl=ja&amp;user=XFuzzH0AAAAJ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5"/></svg>Google Scholar</a></li>
+  <!-- ORCID -->
+  <li><a href="https://orcid.org/0009-0002-2205-2189"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M8.5 10v6M8.5 7.6v.1M11.5 10v6h1.8a3 3 0 0 0 0-6z"/></svg>ORCID</a></li>
+  <!-- LinkedIn -->
+  <li><a href="https://www.linkedin.com/in/kento-usui-b08793455/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M7.5 10v6.5M7.5 7.4v.1M11 16.5V10M11 13c0-2 1.2-3 2.7-3s2.3 1 2.3 3v3.5"/></svg>LinkedIn</a></li>
+</ul>
+</aside>
+
+<main id="main">
+
+<!-- ==================== ABOUT ==================== -->
+<!-- Edit your self-introduction in the <p>...</p> below -->
+<section id="about-text" aria-labelledby="h-about">
+<h2 id="h-about">About</h2>
+<p>I am a Ph.D. student in the Department of Earth and Planetary Science at the University of Tokyo. My research focuses on (sub)mesoscale air-sea interaction in the Kuroshio Extension region and how these small scale air-sea interaction processes have rectifying effect on the large-scale circulations in this region.</p>
+<!-- RESEARCH TOPICS: each topic is one <div>...</div> block. Title in <h4>, description in <p> -->
+<div class="research">
+  <!-- Topic 1 -->
+  <div>
+    <h4>(Sub)mesoscale air-sea interaction in the Kuroshio Extension region</h4>
+    <p>Using ocean models to study how eddies and fronts in the Kuroshio Extension region modify surface winds or heat fluxes, and how these changes in the atmosphere feedbacks on the ocean.</p>
+  </div>
+  <!-- Topic 2 -->
+  <div>
+    <h4>Eddy-induced non-linear Ekman pumping</h4>
+    <p>We have developed an analytical equation for the vertical motion associated with mesoscale eddies subject to wind forcing (Ekman pumping velocity). The new formulation depends not only on sea surface height or relative vorticity which is shown by Stern (1965), but also on sea surface temperature and salinity to account for density anomalies or frontal structure associated with mesoscale eddies. We have used Japanese Ocean General Circulation Model (OGCM) For the Earth Simulator (OFES) output to verify the new analytical Ekman pumping formulation.<br>This work is featured on the <a href="https://www.pmel.noaa.gov/news-and-media/highlights/importance-geostrophic-shear-eddy-induced-ekman-pumping-verification-mesoscale-eddies-kuroshio">NOAA/PMEL website</a>.</p>
+  </div>
+</div>
+</section>
+
+<!-- ==================== PUBLICATIONS ==================== -->
+<section id="publications">
+<h2>Publications</h2>
+<p class="note">My name is in bold.</p>
+
+<!-- ==================== PEER-REVIEWED PAPERS ==================== -->
+<!-- add a new paper as a new <li>...</li> line at the TOP of the list (newest first) -->
+<h3>Peer-reviewed papers</h3>
+<ol class="pubs" reversed>
+<li><span class="me">K. Usui</span>, T. Tozuka, M. F. Cronin. Importance of geostrophic shear on eddy-induced Ekman pumping: Verification by mesoscale eddies in the Kuroshio Extension region. <span class="venue">J. Phys. Oceanogr., 56, 1245–1252 (2026)</span> <a href="https://doi.org/10.1175/JPO-D-25-0105.1">doi:10.1175/JPO-D-25-0105.1</a></li>
+</ol>
+
+<!-- ==================== PRESENTATIONS ==================== -->
+<!-- add a new talk as a new <li>...</li> line at the TOP of the list (newest first) -->
+<h3>Presentations</h3>
+<ol class="pubs" reversed>
+<li><span class="me">K. Usui</span>, T. Tozuka. Roles of mesoscale current and thermal feedbacks in the Kuroshio Extension simulated by an ocean model. <span class="venue">Japan Geoscience Union Meeting 2026, Chiba, Japan, May 2026 (oral)</span></li>
+<li><span class="me">K. Usui</span>, T. Tozuka. Turbulent vertical viscosity dependence of Ekman pumping velocity considering geostrophic shear: Verification by mesoscale eddies in the Kuroshio Extension region. <span class="venue">The Oceanographic Society of Japan 2025 Fall Meeting, Hokkaido, Japan, Sep 2025 (oral)</span></li>
+<li><span class="me">K. Usui</span>, T. Tozuka, M. F. Cronin. Importance of geostrophic shear on eddy-induced Ekman pumping and associated vertical heat transport in the Kuroshio Extension region. <span class="venue">International Workshop “Mid-latitude Atmosphere-Ocean-Ecosystem Interactions: Processes, Predictability, and Habitability”, Fukuoka, Japan, Jul 2025 (oral)</span></li>
+<li><span class="me">K. Usui</span>, T. Tozuka, M. F. Cronin. Importance of geostrophic shear on eddy-induced Ekman pumping and associated vertical heat transport in the Kuroshio Extension region. <span class="venue">APL-ICAR Workshop “Recent Advances in Understanding and Mitigating Climate Extremes in the Asia-Pacific Region”, Kanagawa, Japan, Jul 2025 (oral)</span></li>
+<li><span class="me">K. Usui</span>, T. Tozuka. Importance of geostrophic shear on eddy-induced Ekman pumping and associated vertical heat transport in the Kuroshio Extension region. <span class="venue">Japan Geoscience Union Meeting 2025, Chiba, Japan, May 2025 (poster)</span></li>
+<li><span class="me">K. Usui</span>, T. Tozuka. Importance of geostrophic shear on eddy-induced Ekman pumping in the Kuroshio Extension region. <span class="venue">2025 Workshop on Ocean and Atmosphere Simulations, Kanagawa, Japan, Mar 2025 (oral)</span></li>
+<li><span class="me">K. Usui</span>, T. Tozuka. Importance of geostrophic shear on eddy-induced Ekman pumping in the Kuroshio Extension region. <span class="venue">CLIVAR Climate Dynamics Panel 5th Annual Workshop, Victoria, Australia, Feb 2025 (oral)</span></li>
+<li><span class="me">K. Usui</span>, T. Tozuka. Importance of geostrophic shear on eddy-induced Ekman pumping in the Kuroshio Extension region. <span class="venue">The Oceanographic Society of Japan 2024 Fall Meeting, Tokyo, Japan, Sep 2024 (oral)</span></li>
+<li><span class="me">K. Usui</span>, T. Tozuka. Importance of the surface geostrophic shear stress on eddy-induced Ekman pumping in the Kuroshio-Oyashio confluence region. <span class="venue">Japan Geoscience Union Meeting 2024, Chiba, Japan, May 2024 (oral)</span></li>
+<li><span class="me">K. Usui</span>, T. Kawamura, S. Okajima, S. Sekizawa, A. Miyamoto, K. Toda, Y. Kosaka, H. Nakamura. Modulations of Northern Annular Mode due to global warming. <span class="venue">Japan Geoscience Union Meeting 2023, Chiba, Japan, May 2023 (oral)</span></li>
+</ol>
+</section>
+
+<!-- ==================== CV ==================== -->
+<section id="cv">
+<h2>CV</h2>
+<!-- The first button opens files/cv.pdf. To update it, upload a new PDF with the same name to the files folder -->
+<div class="actions"><a class="button" href="files/cv.pdf">Download CV (PDF)</a><a class="button ghost" href="https://scholar.google.co.jp/citations?hl=ja&amp;user=XFuzzH0AAAAJ">Google Scholar</a></div>
+
+<!-- ==================== EDUCATION ==================== -->
+<!-- one <li> per line, newest first. Date in <span class="when">, text in <div class="what">, optional detail in <small>. To link an item, wrap its text in <a href="URL">...</a> -->
+<h3>Education</h3>
+<ul class="dated">
+<li><span class="when">2025 –</span><div class="what">Ph.D. student, The University of Tokyo, Japan<small>Advisor: Prof. Tomoki Tozuka</small></div></li>
+<li><span class="when">2023 – 2025</span><div class="what">M.S., Physical Oceanography, The University of Tokyo, Japan<small>Thesis: Importance of geostrophic shear on eddy-induced Ekman pumping in the Kuroshio Extension region. Advisor: Prof. Tomoki Tozuka</small></div></li>
+<li><span class="when">2019 – 2023</span><div class="what">B.S., Earth and Planetary Physics, The University of Tokyo, Japan</div></li>
+</ul>
+
+<!-- ==================== FELLOWSHIPS AND AWARDS ==================== -->
+<!-- one <li> per line, newest first. Date in <span class="when">, text in <div class="what">, optional detail in <small>. To link an item, wrap its text in <a href="URL">...</a> -->
+<h3>Fellowships and awards</h3>
+<ul class="dated">
+<li><span class="when">Apr 2026 –</span><div class="what">Japan Society for the Promotion of Science (JSPS) Research Fellow, DC2</div></li>
+<li><span class="when">Sep 2025</span><div class="what"><a href="https://kaiyo-gakkai.jp/annual_meeting/2025fw/presentation-award-for-young-researchers/">Outstanding Student Presentation Award, Oceanographic Society of Japan 2025 Fall Meeting</a></div></li>
+<li><span class="when">Jul 2025</span><div class="what">Outstanding Student Presentation Award, International Workshop “Mid-latitude Atmosphere-Ocean-Ecosystem Interactions: Processes, Predictability, and Habitability”</div></li>
+<li><span class="when">Apr 2025</span><div class="what"><a href="https://www.u-tokyo.ac.jp/focus/en/articles/z1301_00059.html">Student representative, The University of Tokyo AY2025 Graduate Matriculation Ceremony</a></div></li>
+<li><span class="when">Oct 2023 –</span><div class="what">The International Graduate Program for Excellence in Earth-Space Science (IGPEES), The University of Tokyo</div></li>
+</ul>
+
+<!-- ==================== GRANTS ==================== -->
+<!-- one <li> per line, newest first. Date in <span class="when">, text in <div class="what">, optional detail in <small>. To link an item, wrap its text in <a href="URL">...</a> -->
+<h3>Grants</h3>
+<ul class="dated">
+<li><span class="when">2026 – 2028</span><div class="what">JSPS Grant-in-Aid for Early-Career Scientists<small>Identifying factors behind decadal variations of sea-surface temperature fronts in the Kuroshio Extension region: Focusing on oceanic mesoscale structure</small></div></li>
+</ul>
+
+<!-- ==================== SEMINARS ==================== -->
+<!-- one <li> per line, newest first. Date in <span class="when">, text in <div class="what">, optional detail in <small>. To link an item, wrap its text in <a href="URL">...</a> -->
+<h3>Seminars</h3>
+<ul class="dated">
+<li><span class="when">Jun 2026</span><div class="what">OASIS Air-Sea Flux from Space Webinar Series</div></li>
+<li><span class="when">Nov 2025</span><div class="what">Kyoto University, Kyoto, Japan (host: Prof. Yutaka Yoshikawa)<small>Funded by the Oceanographic Society of Japan</small></div></li>
+</ul>
+
+<!-- ==================== TEACHING AND SERVICE ==================== -->
+<!-- one <li> per line, newest first. Date in <span class="when">, text in <div class="what">, optional detail in <small>. To link an item, wrap its text in <a href="URL">...</a> -->
+<h3>Teaching and service</h3>
+<ul class="dated">
+<li><span class="when">Dec 2025</span><div class="what">Local organizer, 2025 International Workshop on Interbasin Interaction</div></li>
+<li><span class="when">Apr – Aug 2023</span><div class="what">Teaching Assistant, Exercises in Earth and Planetary Physics, The University of Tokyo</div></li>
+</ul>
+
+<!-- ==================== SKILLS ==================== -->
+<!-- one <li> per line, newest first. Date in <span class="when">, text in <div class="what">, optional detail in <small>. To link an item, wrap its text in <a href="URL">...</a> -->
+<h3>Skills</h3>
+<ul class="dated">
+<li><span class="when">Programming</span><div class="what">Python, Fortran</div></li>
+<li><span class="when">Numerical simulation</span><div class="what">Regional Ocean Modeling System (ROMS)</div></li>
+</ul>
+</section>
+
+<!-- ==================== CONTACT ==================== -->
+<!-- each item has a label in <dt> and its value in <dd> -->
+<section id="contact">
+<h2>Contact</h2>
+<dl class="kv">
+  <!-- Email -->
+  <dt>Email</dt>
+  <dd>k_usui [at] eps.s.u-tokyo.ac.jp</dd>
+  <!-- Address -->
+  <dt>Address</dt>
+  <dd>Department of Earth and Planetary Science, The University of Tokyo, 7-3-1 Hongo, Bunkyo-ku, Tokyo 113-0033, Japan</dd>
+</dl>
+<!-- LINKS: each link is one <li> -->
+<ul class="linklist">
+  <!-- Department of Earth and Planetary Science -->
+  <li><a href="https://www.eps.s.u-tokyo.ac.jp/en/">Department of Earth and Planetary Science</a></li>
+  <!-- Tozuka-Lab -->
+  <li><a href="https://www-aos.eps.s.u-tokyo.ac.jp/~tozuka/indexe.html">Tozuka-Lab</a></li>
+</ul>
+</section>
+</main>
+</div>
+
+<footer><div class="wrap">© 2026 Kento Usui</div></footer>
+</body>
+</html>
